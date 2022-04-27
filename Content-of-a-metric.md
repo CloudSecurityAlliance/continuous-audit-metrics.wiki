@@ -56,7 +56,14 @@ The expression is either:
 1. A mathematical formula describing the measurement; or,
 2. A description of the conditions and rules for performing the measurement of a security attribute.
 
-YAML: Complex (_to be detailed_)
+YAML `expression`, a structure composed of the following fields:
+
+- `formula`: a _string_ describing the metric's measurement method as a mathematical expression, as commonly expressed in programming languages like javascript or C (e.g. "100*A/B").
+- `parameters`: an _array_ of elements further describing the variables that are used in the formula. Each element contains the following fields:
+  - `id`: an optional unique identifier for the parameter. If different metric formulas use the same parameter, these parameters should have the same id.
+  - `name`: the name of the parameter as it appears in the formula (e.g. "A")
+  - `description`: a human-readable description of the parameter.
+
 
 #### 6. Rules
 
