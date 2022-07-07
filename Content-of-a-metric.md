@@ -12,8 +12,9 @@ Each metric in the catalog contains the following fields:
 6. Rules ⭐
 7. SLO Recommendations ⭐
 8. Implementation guidelines
+9. Auditing guidelines
 
-These fields are details hereafer. Contributors of new metrics should try to provide at least the fields marked with a start symbol above. 
+These fields are details hereafter. Contributors of new metrics should try to provide at least the fields marked with a start symbol above. 
 
 #### 1. Primary CCMv4 Control ID
 
@@ -85,3 +86,7 @@ YAML: Complex (_to be detailed_)
 An optional set of guidelines and clarifications that may assist the reader in the interpretation and implementation of the proposed metric.
 
 YAML: `implementationGuidelines` (Text)
+
+#### 9. Auditing guidelines
+
+An optional set of guidelines that describe how to assess the implementation of the metric, from an auditing perspective.
