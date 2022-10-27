@@ -89,4 +89,4 @@ YAML: `implementationGuidelines` (Text)
 
 #### 9. Auditing guidelines
 
-An optional set of guidelines that describe how to assess the implementation of the metric, from an auditing perspective.
+An optional set of guidelines that describe how to assess the implementation of the metric, from an auditing perspective. An outline for audit guideline contents is in discussion. Follow [Issue #17](https://github.com/cloudsecurityalliance/continuous-audit-metrics/issues/17) for examples and details. 
